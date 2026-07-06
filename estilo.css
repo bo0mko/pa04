@@ -1,0 +1,299 @@
+html{
+    scroll-behavior: smooth;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+:root{
+    color: var(rgb(30, 57, 50));
+}
+#contenedor{    
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform: translateX(-50%) translateY(-50%);
+    text-align: center;  
+    font-family: Georgia, 'Times New Roman', Times, serif;    
+}
+main{
+    background-image: url(img/fondo.png)  ;
+    background-size: cover;
+    min-height: 150vh
+}
+.menu{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    margin:20px;
+}
+.menu li{
+    padding:10px
+}
+.menu li a{
+    text-decoration: none;
+    padding:10px;
+    text-transform: uppercase;
+    color:black 
+}
+.menu li a:hover{
+    opacity: 0.5;
+}
+
+.redes{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    
+}
+.redes li a{
+    padding: 5px;
+}
+h1{
+    font-size: 5em;
+    letter-spacing: 7px;
+    padding:20px;
+    font-style: inherit;
+    text-align: center; 
+    
+    
+}
+h2{
+    font-size: 1.5em;
+    margin: 20px;
+    text-align: center;
+}
+#cafe{
+    width: 70%;
+    margin: auto;
+    height: 2500px;
+    background-color: rgb(187, 204, 161);
+}
+#cafe nav ul a{
+    color: rgb(30, 57, 50)
+}
+#contenido{
+    padding:20px;
+}
+#bebe img{
+    width: 100%;
+    border-radius: 20px;
+}
+h1 a{
+    text-decoration: none;
+    color: black;
+}
+h1 a:hover{
+    opacity: 80%;
+}
+#vasos{
+    float:left; 
+    margin:10px;    
+}
+#foto{
+    width:50px;
+    border-radius: 50%;    
+}
+figure{
+    float:right;
+    text-align: center;
+    font-size: 0.8em;
+    color:#733A19
+}
+#contenido p{
+    text-align: justify;
+    padding:20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#galeria {
+  width: 100%;  
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.item {
+    width: 25%;  
+    margin:10px;
+    text-align: center;  
+}
+.item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 5px;
+    box-shadow: 4px 4px 10px rgba(27, 145, 214, 0.5)
+}
+#contenido .item p{
+    text-align: center;
+    font-style: inherit;
+}
+.video{
+    border:4px double white;
+    position:relative;
+    padding-bottom: 56%;
+    height:0;
+    box-shadow: 2px 2px 2px;
+}
+.video iframe{
+    width: 100%;
+    position:absolute;
+    height: 100%;
+}
+/* contactos */
+#informacion{
+    display:flex;
+    justify-content: space-around;
+}
+.info{    
+    padding:5px;
+    overflow-x: auto;
+    text-align: center;
+}
+table{
+    border-collapse: collapse;
+    padding:5px;
+    width: 100%;
+}
+th{
+    height: 30px;
+    background-color: rgb(1, 32, 5); 
+    color:white      
+}
+td{
+    border:1px solid white;
+    padding:5px;
+}
+form{    
+    padding:10px;
+}
+input,textarea{
+    width:100%;
+    margin-bottom: 5px;
+}
+input[value="ENVIAR"]{
+    padding:5px;
+    background-color: rgb(2, 63, 29);
+    color:white;
+    font-weight: bold;
+}
+textarea{
+    padding:5px;
+}
+#titulo{
+    text-align: center;
+    background-color: rgb(1, 32, 5);
+    color:white;
+    padding:5px;
+    font-weight: bold;
+}
+.googlemaps{
+    padding:10px;
+    width: 100%; 
+    align-items: center;
+}
+article{
+    width: 45%;    
+}
+.info img{
+    width: 50%;
+    border:5px solid white;
+    margin-top: 5px;
+}
+/* nosotros */
+.nosotros{
+    display: grid;
+    grid-template-areas:
+        "sup sup"
+        "izq der"
+        "inf inf";
+    gap:10px;
+    grid-template-columns: 4fr 1fr;    
+}
+.header{
+    grid-area: sup;
+    background-color: rgb(14, 43, 14);
+    color:white;
+}
+.section{
+    grid-area: izq;
+}
+.aside{
+    grid-area: der;
+}
+.footer{
+    grid-area: inf;
+    text-align: center;
+    background-color: rgb(14, 43, 14);
+    color: white;
+    padding: 20px 0;
+}
+#imagenes{
+    text-align: center;
+}
+#imagenes img{
+    width:45%;
+    margin: 10px;
+    
+}
+.aside h4{
+    text-align: center;
+}
+.section h4{
+    padding:5px
+}
+.section hr{
+    width: 90%;
+    margin: 10px auto;
+}
+.aside img{
+    max-width: 100%;
+}
+/* promociones */
+.tarjeta-promo{
+    background-color: white;
+    border: 1px dashed #222020;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    text-align: center;
+    margin: auto;
+    max-width: 500px;
+    animation-name: pulsoEfecto;
+    animation-duration: 3.2s;
+    animation-iteration-count: infinite;
+}
+.btn-cupon{
+    background-color: #004203;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.btn-cupon:hover{
+    background-color: #45a049;
+}
+@keyframes pulsoEfecto {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(33, 184, 71, 0.4);
+            }
+            50% {
+                transform: scale(1.03);
+                box-shadow: 0 0 15px 5px rgba(255, 255, 255, 0.973);
+            }
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgb(0, 0, 0);
+            }
+        }
